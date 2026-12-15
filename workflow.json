@@ -3,7 +3,7 @@
   "meta": {
     "instanceId": "a5925672c1c1d5613a7bfd347269edc98458b5a7e08f0bf7445ee5349c8e0d91"
   },
-  "name": "Triage WhatsApp clinic requests with OpenAI, Slack and Data Tables",
+  "name": "Triage WhatsApp clinic requests with OpenAI, Slack, and Data Tables",
   "tags": [],
   "nodes": [
     {
